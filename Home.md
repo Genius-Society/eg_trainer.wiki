@@ -10,7 +10,7 @@ Medical image computing (MIC) is an interdisciplinary field at the intersection 
 
 Sample data download at <https://github.com/george-chou/MIC/releases/tag/v1.1>
 
-## User manual
+## Usage
 
 ### Medical Image Enhancement (MIE)
 
