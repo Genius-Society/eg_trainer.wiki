@@ -4,6 +4,12 @@
 
 Medical image computing (MIC) is an interdisciplinary field at the intersection of computer science, information engineering, electrical engineering, physics, mathematics and medicine. This field develops computational and mathematical methods for solving problems pertaining to medical images and their use for biomedical research and clinical care. Within the MIC domain, there are three essential medial image analysis techniques, namely, medical image enhancement (MIE) and medical image segmentation (MIS).
 
+## Downloads
+
+3D Slicer download at <https://download.slicer.org/>
+
+Sample data download at <https://github.com/george-chou/MIC/releases/tag/v1.1>
+
 ## User manual
 
 ### Medical Image Enhancement (MIE)
