@@ -40,7 +40,7 @@ Region-growing algorithm can perform medical image segmentation task via delinea
 
 2.	Import the source code `MedicalImageSegmentation.py` to Slicer. Then restart Slicer, and find this `Task B - MIS` module in `Assignment`;
 
-3.	Open source code `MedicalImageSegmentation.py` and implement your solution. Some instructions and tips are provided in the source code;
+3.	Open source code `MedicalImageSegmentation.py`;
 
 4.	After modifying your code, save it and then click on the `Reload` button to reload the module, so you don’t need to restart Slicer;
 
