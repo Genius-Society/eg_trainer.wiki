@@ -18,11 +18,11 @@ You are expected to program an image filtering algorithm with Python, which perf
 
 1.	Load data `MRHead.nrrd` to Slicer;
 
-2.	Import the source code ‘MedicalImageEnhancement.py’ to Slicer. Then restart Slicer, and find this ‘Task A - MIE’ module in ‘Assignment’;
+2.	Import the source code `MedicalImageEnhancement.py` to Slicer. Then restart Slicer, and find this `Task A - MIE` module in `Assignment`;
 
-3.	Open source code ‘MedicalImageEnhancement.py’ and implement your solution. Some instructions and tips are provided in the source code;
+3.	Open source code `MedicalImageEnhancement.py`;
 
-4.	After modifying your code, save it and then click on the ‘Reload’ button to reload the module, so you don’t need to restart Slicer;
+4.	After modifying your code, save it and then click on the `Reload` button to reload the module, so you don’t need to restart Slicer;
 
 <div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w1.PNG"/></div>
 
@@ -30,18 +30,18 @@ You are expected to program an image filtering algorithm with Python, which perf
 
 <div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w2.png"/></div>
 
-### Medical Image Segmentation (MIS)
+### MIS
 
 Region-growing algorithm can perform medical image segmentation task via delineating ROIs iteratively. 
 
-1.	Load ‘MRBrainTumor.nrrd’ from the files provided. Use ’Editor’ module to draw a single dot in the slice which tumor has a clear boundary;
+1.	Load `MRBrainTumor.nrrd` from the files provided. Use `Editor` module to draw a single dot in the slice which tumor has a clear boundary;
 
 <div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w3.png"/></div>
 
-2.	Import the source code ‘MedicalImageSegmentation.py’ to Slicer. Then restart Slicer, and find this ‘Task B - MIS’ module in ‘Assignment’;
+2.	Import the source code `MedicalImageSegmentation.py` to Slicer. Then restart Slicer, and find this `Task B - MIS` module in `Assignment`;
 
-3.	Open source code ‘MedicalImageSegmentation.py’ and implement your solution. Some instructions and tips are provided in the source code;
+3.	Open source code `MedicalImageSegmentation.py` and implement your solution. Some instructions and tips are provided in the source code;
 
-4.	After modifying your code, save it and then click on the ‘Reload’ button to reload the module, so you don’t need to restart Slicer;
+4.	After modifying your code, save it and then click on the `Reload` button to reload the module, so you don’t need to restart Slicer;
 
-5.	Click ‘Apply’ to see the results. Tune the global and local parameters to find the best segmentation result.
+5.	Click `Apply` to see the results. Tune the global and local parameters to find the best segmentation result.
