@@ -16,11 +16,11 @@ Medical image computing (MIC) is an interdisciplinary field at the intersection 
 
 4.	After modifying your code, save it and then click on the ‘Reload’ button to reload the module, so you don’t need to restart Slicer;
 
-<img align=center width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w1.PNG"/>
+<div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w1.PNG"/></div>
 
 5.	Change the layout to displace Red Slice only. Superimpose the MRHead onto MRHead_filtered, and then change the opacity to see the difference between them.
 
-<img align=center width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w2.png"/>
+<div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w2.png"/></div>
 
 ### Medical Image Segmentation (MIS)
 
@@ -28,7 +28,7 @@ Region-growing algorithm can perform medical image segmentation task via delinea
 
 1.	Load ‘MRBrainTumor.nrrd’ from the files provided. Use ’Editor’ module to draw a single dot in the slice which tumor has a clear boundary;
 
-<img align=center width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w3.png"/>
+<div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w3.png"/></div>
 
 2.	Import the source code ‘MedicalImageSegmentation.py’ to Slicer. Then restart Slicer, and find this ‘Task B - MIS’ module in ‘Assignment’;
 
