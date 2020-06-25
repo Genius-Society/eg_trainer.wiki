@@ -12,11 +12,11 @@ Sample data download at <https://github.com/george-chou/MIC/releases/tag/v1.1>
 
 ## Usage
 
-### Medical Image Enhancement (MIE)
+### MIE
 
-You are expected to program an image filtering algorithm with Python, which performs a convolution on the 3D volume MRHead.nrrd. The filters to be used, include the smoothing (already implemented in the code given), sharpening and edge detection filters. 
+You are expected to program an image filtering algorithm with Python, which performs a convolution on the 3D volume `MRHead.nrrd`. The filters to be used, include the smoothing, sharpening and edge detection filters. 
 
-1.	Load data MRHead.nrrd to Slicer;
+1.	Load data `MRHead.nrrd` to Slicer;
 
 2.	Import the source code ‘MedicalImageEnhancement.py’ to Slicer. Then restart Slicer, and find this ‘Task A - MIE’ module in ‘Assignment’;
 
