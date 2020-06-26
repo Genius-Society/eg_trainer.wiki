@@ -18,7 +18,7 @@ You are expected to program an image filtering algorithm with Python, which perf
 
 1.	Load data _MRHead.nrrd_ to Slicer;
 
-2.	Import the source code _MedicalImageEnhancement.py_ to Slicer. Then restart Slicer, and find this _Task A - MIE_ module in _Assignment_;
+2.	Import the source code _MedicalImageEnhancement.py_ to Slicer. Then restart Slicer, and find _Task A - MIE_ module in _Assignment_;
 
 3.	Open source code _MedicalImageEnhancement.py_;
 
@@ -32,13 +32,13 @@ You are expected to program an image filtering algorithm with Python, which perf
 
 ### MIS
 
-Region-growing algorithm can perform medical image segmentation task via delineating ROIs iteratively. 
+Region-growing algorithms can perform medical image segmentation tasks via delineating ROIs iteratively. 
 
 1.	Load _MRBrainTumor.nrrd_ from the files provided. Use _Editor_ module to draw a single dot in the slice which tumor has a clear boundary;
 
 <div align=center><img width="605" src="https://github.com/george-chou/MIC/raw/master/.github/w3.png"/></div>
 
-2.	Import the source code _MedicalImageSegmentation.py_ to Slicer. Then restart Slicer, and find this _Task B - MIS_ module in _Assignment_;
+2.	Import the source code _MedicalImageSegmentation.py_ to Slicer. Then restart Slicer, and find _Task B - MIS_ module in _Assignment_;
 
 3.	Open source code _MedicalImageSegmentation.py_;
 
