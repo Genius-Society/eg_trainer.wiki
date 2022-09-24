@@ -24,11 +24,11 @@ You are expected to program an image filtering algorithm with Python, which perf
 
 4.	After modifying your code, save it and then click on the _Reload_ button to reload the module, so you don’t need to restart Slicer;
 
-<div align=center><img width="605" src="https://george-chou-github-io.vercel.app/covers/MIC/w1.PNG"/></div>
+<div align=center><img width="605" src="https://picrepo.netlify.app/MIC/w1.PNG"/></div>
 
 5.	Change the layout to displace Red Slice only. Superimpose the MRHead onto MRHead_filtered, and then change the opacity to see the difference between them.
 
-<div align=center><img width="605" src="https://george-chou-github-io.vercel.app/covers/MIC/w2.png"/></div>
+<div align=center><img width="605" src="https://picrepo.netlify.app/MIC/w2.png"/></div>
 
 ### MIS
 
@@ -36,7 +36,7 @@ Region-growing algorithms can perform medical image segmentation tasks via delin
 
 1.	Load _MRBrainTumor.nrrd_ from the files provided. Use the _Editor_ module to draw a single dot in the slice which tumor has a clear boundary;
 
-<div align=center><img width="605" src="https://george-chou-github-io.vercel.app/covers/MIC/w3.png"/></div>
+<div align=center><img width="605" src="https://picrepo.netlify.app/MIC/w3.png"/></div>
 
 2.	Import the source code _MedicalImageSegmentation.py_ to Slicer. Then restart Slicer, and find _Task B - MIS_ module in _Assignment_;
 
